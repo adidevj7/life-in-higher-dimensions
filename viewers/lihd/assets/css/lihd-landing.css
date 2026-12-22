@@ -1,0 +1,86 @@
+/* lihd-landing.css: the landing view (cards only) of "Life in Higher Dimensions".
+   Uses the tokens of lihd.css (--paper, --ink, --grey, --rule,
+   --link, --serif, --sans, --mono). Used by lihd-landing.js. */
+
+.lihd-landing { padding-top: clamp(16px, 2.4vw, 28px); border-top: 1px solid var(--ink); }   /* the tab strip's top rule, kept on the landing view */
+.lihd-landing nav { display: block; }
+#lihd-panel-home.lihd-panel { padding-top: 0; }   /* the rule sits right under the title, where the tab strip would be */
+
+.lihd-land-grid { list-style: none; margin: 0; padding: 0; display: grid; }
+.lihd-land-bodies { grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: 26px 22px; }
+.lihd-land-sides {
+  grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px;
+  margin-top: clamp(22px, 3vw, 34px); padding-top: clamp(16px, 2vw, 22px);
+  border-top: 1px solid var(--rule);
+}
+.lihd-land-item { min-width: 0; }
+
+/* a card is one link: picture, then label, then one line */
+.lihd-land-card {
+  display: flex; flex-direction: column; gap: 10px; height: 100%;
+  color: var(--ink); text-decoration: none; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.lihd-land-card:hover { color: var(--ink); }
+.lihd-land-card:focus-visible { outline: 1px solid var(--link); outline-offset: 5px; }
+
+.lihd-land-pic {
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+  border: 1px solid var(--rule); background: var(--paper);
+  transition: border-color 160ms ease;
+}
+.lihd-land-pic::after {            /* the dimension colour, a hairline that thickens on hover */
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: var(--card-colour, var(--ink)); opacity: 0.9;
+  transition: height 160ms ease;
+}
+.lihd-land-pic img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.lihd-land-pic-thumb img { object-fit: contain; padding: 14%; opacity: 0.8; }
+.lihd-land-pic-empty { background: rgba(26, 25, 23, 0.03); }
+.lihd-land-card:hover .lihd-land-pic,
+.lihd-land-card:focus-visible .lihd-land-pic { border-color: var(--ink); }
+.lihd-land-card:hover .lihd-land-pic::after,
+.lihd-land-card:focus-visible .lihd-land-pic::after { height: 3px; }
+
+.lihd-land-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.lihd-land-label { display: flex; align-items: center; gap: 8px; }
+.lihd-land-name {
+  font-family: var(--serif); font-weight: 300; font-size: 22px; line-height: 1.15; letter-spacing: -0.01em;
+}
+.lihd-land-line {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  font-size: 15px; line-height: 1.4; color: var(--grey);
+}
+.lihd-land-line em { font-style: normal; }   /* "ralker" inside an italic line stands out upright */
+.lihd-land-card:hover .lihd-land-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* Method and Explore: set apart, as on the tab strip; picture left, words right */
+.lihd-land-side .lihd-land-card { flex-direction: row; align-items: center; gap: 20px; }
+.lihd-land-side .lihd-land-pic { flex: 0 0 auto; width: min(44%, 260px); }
+.lihd-land-side .lihd-land-pic::after { display: none; }
+.lihd-land-side .lihd-land-name {
+  font-family: var(--mono); font-weight: 400; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.lihd-land-icon { width: 26px; height: 26px; flex: 0 0 auto; color: var(--ink); }
+
+/* phone: the first body full width, then two columns; Method and Explore stacked cards */
+@media (max-width: 700px) {
+  .lihd-land-bodies { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .lihd-land-first { grid-column: 1 / -1; }
+  .lihd-land-card { gap: 7px; }
+  .lihd-land-name { font-size: 19px; }
+  .lihd-land-line { font-size: 14px; line-height: 1.35; }
+  .lihd-land-sides { gap: 20px 14px; }
+  .lihd-land-side .lihd-land-card { flex-direction: column; align-items: stretch; gap: 7px; }
+  .lihd-land-side .lihd-land-pic { width: 100%; }
+  .lihd-land-icon { width: 22px; height: 22px; }
+}
+
+/* mid widths: three body cards a row */
+@media (min-width: 701px) and (max-width: 1000px) {
+  .lihd-land-bodies { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lihd-land-pic, .lihd-land-pic::after { transition: none; }
+}

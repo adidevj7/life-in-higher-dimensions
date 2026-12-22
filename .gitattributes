@@ -1,0 +1,7 @@
+# Large files are tracked with Git LFS (see large_data/README.md). Later lines win: the two small text files
+# of large_data/ are kept in plain git.
+large_data/** filter=lfs diff=lfs merge=lfs -text
+large_data/README.md !filter !diff !merge text
+large_data/MANIFEST.tsv !filter !diff !merge text
+# The animations of the READMEs are small binary files in plain git.
+docs/media/*.gif !filter binary

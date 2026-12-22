@@ -1,0 +1,201 @@
+{
+ "definition": "Medians over a sample of 16 trained bodies of the main runs per dimension and band: bodies taken in seed order (42, 7, 123, 2026, 2718) and uid order whose cell count lies in the band; band 'c120' = 110-130 cells, band 'median' = the median cell count of all trained bodies of that dimension +- 5. nodes and muscles are those of the simulated body (after repairs), counted with the body mesher.",
+ "dimensions": {
+  "2": {
+   "median_cells_all_trained": 125.0,
+   "n_trained": 7380,
+   "c120": {
+    "n": 16,
+    "cells": 120.5,
+    "nodes": 89.0,
+    "muscles": 209.5
+   },
+   "median": {
+    "n": 16,
+    "cells": 126.0,
+    "nodes": 90.0,
+    "muscles": 215.0
+   }
+  },
+  "3": {
+   "median_cells_all_trained": 126.0,
+   "n_trained": 7380,
+   "c120": {
+    "n": 16,
+    "cells": 122.0,
+    "nodes": 128.5,
+    "muscles": 473.0
+   },
+   "median": {
+    "n": 16,
+    "cells": 127.0,
+    "nodes": 130.5,
+    "muscles": 479.5
+   }
+  },
+  "4": {
+   "median_cells_all_trained": 143.0,
+   "n_trained": 7380,
+   "c120": {
+    "n": 16,
+    "cells": 122.5,
+    "nodes": 222.0,
+    "muscles": 1128.5
+   },
+   "median": {
+    "n": 16,
+    "cells": 143.0,
+    "nodes": 255.5,
+    "muscles": 1303.0
+   }
+  },
+  "5": {
+   "median_cells_all_trained": 204.0,
+   "n_trained": 7380,
+   "c120": {
+    "n": 16,
+    "cells": 124.0,
+    "nodes": 405.0,
+    "muscles": 2660.5,
+    "sample_seed_uid": [
+     [
+      42,
+      1
+     ],
+     [
+      42,
+      4
+     ],
+     [
+      42,
+      8
+     ],
+     [
+      42,
+      9
+     ],
+     [
+      42,
+      18
+     ],
+     [
+      42,
+      21
+     ],
+     [
+      42,
+      22
+     ],
+     [
+      42,
+      29
+     ],
+     [
+      42,
+      31
+     ],
+     [
+      42,
+      45
+     ],
+     [
+      42,
+      48
+     ],
+     [
+      42,
+      53
+     ],
+     [
+      42,
+      58
+     ],
+     [
+      42,
+      59
+     ],
+     [
+      42,
+      62
+     ],
+     [
+      42,
+      70
+     ]
+    ]
+   },
+   "median": {
+    "n": 16,
+    "cells": 206.0,
+    "nodes": 554.0,
+    "muscles": 3906.0,
+    "sample_seed_uid": [
+     [
+      42,
+      43
+     ],
+     [
+      42,
+      89
+     ],
+     [
+      42,
+      96
+     ],
+     [
+      42,
+      118
+     ],
+     [
+      42,
+      134
+     ],
+     [
+      42,
+      232
+     ],
+     [
+      42,
+      247
+     ],
+     [
+      42,
+      286
+     ],
+     [
+      42,
+      308
+     ],
+     [
+      42,
+      311
+     ],
+     [
+      42,
+      323
+     ],
+     [
+      42,
+      379
+     ],
+     [
+      42,
+      381
+     ],
+     [
+      42,
+      442
+     ],
+     [
+      42,
+      475
+     ],
+     [
+      42,
+      538
+     ]
+    ]
+   }
+  }
+ }
+}

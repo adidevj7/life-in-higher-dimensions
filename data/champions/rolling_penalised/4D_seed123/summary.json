@@ -1,0 +1,29 @@
+{
+ "campaign": "rolling_penalised",
+ "dimension": 4,
+ "seed": 123,
+ "champion_uid": 1384,
+ "champion_generation_born": 29,
+ "generations_run": 30,
+ "cells": 175,
+ "muscles": 1503,
+ "muscles_source": "rows of W2 in the brain",
+ "fitness": 71.00338652041934,
+ "paper_table": {
+  "dimension": 4,
+  "seed": 123,
+  "campaign": "rolling_penalised",
+  "cells": 175,
+  "muscles": 1503,
+  "distance_m": 71.0,
+  "speed_m_per_s": 7.68,
+  "length_m": 2.58,
+  "relative_speed_L_per_s": 2.98,
+  "froude_L": 2.33,
+  "turns": 0.11,
+  "cpu_replay_m": 71.1
+ },
+ "brain_location": "large_data",
+ "brain_sha256": "18eedc219baabdb8374476a5dbaa5b3d4df9039c81b0cc6a70b03b628c1a4120",
+ "brain_provenance": "run folder (best_policy.pt written by the trainer at the end of the run)"
+}

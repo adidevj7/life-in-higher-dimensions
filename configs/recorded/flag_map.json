@@ -1,0 +1,587 @@
+{
+ "dim": {
+  "kind": "setting",
+  "key": "dim"
+ },
+ "seed": {
+  "kind": "setting",
+  "key": "seed"
+ },
+ "generations": {
+  "kind": "setting",
+  "key": "generations"
+ },
+ "pop": {
+  "kind": "setting",
+  "key": "population"
+ },
+ "newborns": {
+  "kind": "setting",
+  "key": "newborns_per_generation"
+ },
+ "survivors": {
+  "kind": "setting",
+  "key": "survivors"
+ },
+ "lineage_cap": {
+  "kind": "setting",
+  "key": "lineage_cap"
+ },
+ "cold_front_guarantee": {
+  "kind": "setting",
+  "key": "keep_scratch_front",
+  "conversion": "bool"
+ },
+ "pick_front0": {
+  "kind": "setting",
+  "key": "pick_front0"
+ },
+ "pick_front1": {
+  "kind": "setting",
+  "key": "pick_front1"
+ },
+ "pick_uniform": {
+  "kind": "setting",
+  "key": "pick_uniform"
+ },
+ "warm_frac": {
+  "kind": "setting",
+  "key": "inherit_fraction"
+ },
+ "select_mode": {
+  "kind": "fixed",
+  "value": "age_fitness_pareto"
+ },
+ "crossover_prob": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "extra_mutation": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "cell_cost": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "newborn_only": {
+  "kind": "fixed",
+  "value": false
+ },
+ "init_from_mode": {
+  "kind": "inert"
+ },
+ "min_cells": {
+  "kind": "setting",
+  "key": "min_cells"
+ },
+ "max_cells": {
+  "kind": "setting",
+  "key": "newborn_max_cells"
+ },
+ "evo_max_cells": {
+  "kind": "setting",
+  "key": "max_cells"
+ },
+ "init_shape": {
+  "kind": "fixed",
+  "value": "accrete_bornclean"
+ },
+ "mutate_scheme": {
+  "kind": "fixed",
+  "value": "localized"
+ },
+ "canonical_basis": {
+  "kind": "fixed",
+  "value": true
+ },
+ "macro_grow": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "macro_prune": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "mutate_boundary": {
+  "kind": "fixed",
+  "value": false
+ },
+ "simple_mutate": {
+  "kind": "fixed",
+  "value": false
+ },
+ "symmetric": {
+  "kind": "fixed",
+  "value": false
+ },
+ "actuate_diagonals": {
+  "kind": "fixed",
+  "value": false
+ },
+ "seed_cells": {
+  "kind": "inert"
+ },
+ "add_bias": {
+  "kind": "inert"
+ },
+ "simple_ops": {
+  "kind": "inert"
+ },
+ "spring_scale": {
+  "kind": "setting",
+  "key": "spring_scale"
+ },
+ "mass_scale": {
+  "kind": "setting",
+  "key": "mass_scale"
+ },
+ "mu": {
+  "kind": "setting",
+  "key": "mu"
+ },
+ "lam": {
+  "kind": "setting",
+  "key": "lam"
+ },
+ "mass_damping": {
+  "kind": "setting",
+  "key": "drag"
+ },
+ "friction": {
+  "kind": "setting",
+  "key": "friction"
+ },
+ "ground_k": {
+  "kind": "setting",
+  "key": "ground_stiffness"
+ },
+ "ground_c": {
+  "kind": "setting",
+  "key": "ground_damping"
+ },
+ "collide_r": {
+  "kind": "setting",
+  "key": "self_contact_radius"
+ },
+ "collide_k": {
+  "kind": "setting",
+  "key": "self_contact_stiffness"
+ },
+ "mass_floor": {
+  "kind": "setting",
+  "key": "mass_floor"
+ },
+ "damp_clamp": {
+  "kind": "setting",
+  "key": "damping_cap"
+ },
+ "self_collision": {
+  "kind": "fixed",
+  "value": true
+ },
+ "coll_grid": {
+  "kind": "fixed",
+  "value": true
+ },
+ "megakernel": {
+  "kind": "fixed",
+  "value": true
+ },
+ "collide_k_scale": {
+  "kind": "fixed",
+  "value": 1.0
+ },
+ "collide_k_auto": {
+  "kind": "fixed",
+  "value": false
+ },
+ "coll_kappa": {
+  "kind": "fixed",
+  "value": null
+ },
+ "edge_collision": {
+  "kind": "fixed",
+  "value": false
+ },
+ "inv_barrier": {
+  "kind": "fixed",
+  "value": false
+ },
+ "inv_kbar": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "inv_j0": {
+  "kind": "inert"
+ },
+ "edge_r": {
+  "kind": "inert"
+ },
+ "comp_coef": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "comp_base": {
+  "kind": "fixed",
+  "value": null
+ },
+ "comp_mode": {
+  "kind": "inert"
+ },
+ "comp_dimpow": {
+  "kind": "inert"
+ },
+ "height_coef": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "diff_episode": {
+  "kind": "setting",
+  "key": "episode_seconds"
+ },
+ "diff_substeps": {
+  "kind": "setting",
+  "key": "substeps"
+ },
+ "substeps": {
+  "kind": "inert"
+ },
+ "hidden_sizes": {
+  "kind": "setting",
+  "key": "hidden_sizes",
+  "conversion": "int_list"
+ },
+ "diff_amplitude": {
+  "kind": "setting",
+  "key": "amplitude"
+ },
+ "act_omega0": {
+  "kind": "setting",
+  "key": "activation_omega0"
+ },
+ "omega_scale": {
+  "kind": "setting",
+  "key": "clock_scale"
+ },
+ "diff_iters": {
+  "kind": "setting",
+  "key": "learning_steps"
+ },
+ "diff_lr": {
+  "kind": "setting",
+  "key": "step_length"
+ },
+ "momentum": {
+  "kind": "setting",
+  "key": "momentum"
+ },
+ "node_jerk_coef": {
+  "kind": "setting",
+  "key": "jerk_penalty"
+ },
+ "jerk_base": {
+  "kind": "setting",
+  "key": "command_change_penalty",
+  "conversion": "jerk_base"
+ },
+ "jerk_coef": {
+  "kind": "inert"
+ },
+ "jerk_dimpow": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "tumble_mode": {
+  "kind": "setting",
+  "key": "rolling_penalty"
+ },
+ "tumble_coef": {
+  "kind": "setting",
+  "key": "rolling_coefficient"
+ },
+ "tumble_theta0": {
+  "kind": "setting",
+  "key": "rolling_dead_zone"
+ },
+ "tumble_planes": {
+  "kind": "fixed",
+  "value": "watched"
+ },
+ "tumble_gate_negdisp": {
+  "kind": "fixed",
+  "value": "plain"
+ },
+ "polish_iters": {
+  "kind": "setting",
+  "key": "cautious_steps"
+ },
+ "polish_factor": {
+  "kind": "setting",
+  "key": "cautious_factor"
+ },
+ "polish_gate": {
+  "kind": "setting",
+  "key": "cautious_gate"
+ },
+ "control": {
+  "kind": "fixed",
+  "value": "diff"
+ },
+ "diff_backend": {
+  "kind": "fixed",
+  "value": "taichi"
+ },
+ "act_fn": {
+  "kind": "fixed",
+  "value": "sin"
+ },
+ "siren_init": {
+  "kind": "fixed",
+  "value": true
+ },
+ "node_jerk_form": {
+  "kind": "fixed",
+  "value": "n1"
+ },
+ "node_bounce_coef": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "act_lowpass": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "grad_clip": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "slow_clock_mult": {
+  "kind": "fixed",
+  "value": 0.0
+ },
+ "telem_env": {
+  "kind": "fixed",
+  "value": true
+ },
+ "obsnorm_env": {
+  "kind": "fixed",
+  "value": true
+ },
+ "det_eval": {
+  "kind": "fixed",
+  "value": false
+ },
+ "node_jerk_eps": {
+  "kind": "inert"
+ },
+ "diff_hidden": {
+  "kind": "inert"
+ },
+ "diff_mesh": {
+  "kind": "inert"
+ },
+ "diff_compile": {
+  "kind": "inert"
+ },
+ "clock_freqs": {
+  "kind": "inert"
+ },
+ "hidden": {
+  "kind": "inert"
+ },
+ "lr": {
+  "kind": "inert"
+ },
+ "envs": {
+  "kind": "inert"
+ },
+ "minibatch": {
+  "kind": "inert"
+ },
+ "sim_steps": {
+  "kind": "inert"
+ },
+ "inner_updates": {
+  "kind": "inert"
+ },
+ "min_inner": {
+  "kind": "inert"
+ },
+ "plateau_tol": {
+  "kind": "inert"
+ },
+ "rollout_steps": {
+  "kind": "inert"
+ },
+ "action_repeat": {
+  "kind": "inert"
+ },
+ "act_scale": {
+  "kind": "inert"
+ },
+ "act_beta": {
+  "kind": "inert"
+ },
+ "log_std_init": {
+  "kind": "inert"
+ },
+ "smoke": {
+  "kind": "fixed",
+  "value": false
+ },
+ "diff_max_batch": {
+  "kind": "setting",
+  "key": "bodies_per_batch"
+ },
+ "balanced_chunks": {
+  "kind": "setting",
+  "key": "balanced_batches",
+  "conversion": "bool"
+ },
+ "pad_node_bucket": {
+  "kind": "setting",
+  "key": "padding_nodes"
+ },
+ "pad_spring_bucket": {
+  "kind": "setting",
+  "key": "padding_muscles"
+ },
+ "pad_simplex_bucket": {
+  "kind": "setting",
+  "key": "padding_elements"
+ },
+ "pad_msd_bucket": {
+  "kind": "setting",
+  "key": "padding_msd"
+ },
+ "pad_sp_bucket": {
+  "kind": "setting",
+  "key": "padding_contact_samples"
+ },
+ "pack_cell_budget": {
+  "kind": "fixed",
+  "value": 0
+ },
+ "shard_balance": {
+  "kind": "fixed",
+  "value": "index"
+ },
+ "shard_mib_per_slot": {
+  "kind": "inert"
+ },
+ "shard_vram_budget_mib": {
+  "kind": "inert"
+ },
+ "prewarm_chunks": {
+  "kind": "fixed",
+  "value": false
+ },
+ "prewarm_parallel": {
+  "kind": "inert"
+ },
+ "prewarm_workers": {
+  "kind": "inert"
+ },
+ "prewarm_timeout": {
+  "kind": "inert"
+ },
+ "prewarm_episode": {
+  "kind": "inert"
+ },
+ "prewarm_every_gen": {
+  "kind": "inert"
+ },
+ "prewarm_growth": {
+  "kind": "inert"
+ },
+ "prewarm_lookahead": {
+  "kind": "inert"
+ },
+ "prewarm_all_shards": {
+  "kind": "inert"
+ },
+ "diff_gpus": {
+  "kind": "placement"
+ },
+ "workers": {
+  "kind": "inert"
+ },
+ "workers_per_gpu": {
+  "kind": "inert"
+ },
+ "founder_workers": {
+  "kind": "placement"
+ },
+ "mutate_workers": {
+  "kind": "placement"
+ },
+ "mesh_workers": {
+  "kind": "placement"
+ },
+ "compile_threads": {
+  "kind": "placement"
+ },
+ "ticache_pin": {
+  "kind": "placement"
+ },
+ "ticache_root": {
+  "kind": "placement"
+ },
+ "fric_count": {
+  "kind": "archive"
+ },
+ "archive": {
+  "kind": "archive"
+ },
+ "archive_prepolish": {
+  "kind": "archive"
+ },
+ "archive_survivor_blobs": {
+  "kind": "fixed",
+  "value": false
+ },
+ "lineage_best_top_k": {
+  "kind": "setting",
+  "key": "archive_top_lineages"
+ },
+ "telemetry": {
+  "kind": "fixed",
+  "value": "all"
+ },
+ "resumable": {
+  "kind": "archive"
+ },
+ "save_interval": {
+  "kind": "archive"
+ },
+ "resume": {
+  "kind": "archive"
+ },
+ "output": {
+  "kind": "archive"
+ },
+ "stop_file": {
+  "kind": "archive"
+ },
+ "resume_allow_fresh_controller": {
+  "kind": "archive"
+ },
+ "resume_allow_arch_change": {
+  "kind": "archive"
+ },
+ "init_from": {
+  "kind": "fixed",
+  "value": null
+ },
+ "placement": {
+  "kind": "placement"
+ },
+ "_not_recorded": {
+  "damping_cap": {
+   "kind": "setting",
+   "key": "damping_cap",
+   "value": 1.5
+  }
+ }
+}

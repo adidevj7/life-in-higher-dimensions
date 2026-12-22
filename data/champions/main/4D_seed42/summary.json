@@ -1,0 +1,29 @@
+{
+ "campaign": "main",
+ "dimension": 4,
+ "seed": 42,
+ "champion_uid": 837,
+ "champion_generation_born": 17,
+ "generations_run": 30,
+ "cells": 190,
+ "muscles": 1689,
+ "muscles_source": "rows of W2 in the brain",
+ "fitness": 63.544781774282455,
+ "paper_table": {
+  "dimension": 4,
+  "seed": 42,
+  "campaign": "main",
+  "cells": 190,
+  "muscles": 1689,
+  "distance_m": 63.5,
+  "speed_m_per_s": 6.84,
+  "length_m": 2.37,
+  "relative_speed_L_per_s": 2.89,
+  "froude_L": 2.02,
+  "turns": 0.07,
+  "cpu_replay_m": 63.6
+ },
+ "brain_location": "git",
+ "brain_sha256": "080ecc3b0949276bd7ff4f40ac69611420e7a0ed5f7a3c477b26cca858fc95dc",
+ "brain_provenance": "run folder (best_policy.pt written by the trainer at the end of the run)"
+}

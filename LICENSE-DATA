@@ -1,0 +1,22 @@
+Data, figures and documentation in this repository
+(the folders data/, large_data/, docs/, the recorded configurations under
+configs/, outputs of the analysis scripts, the
+data packs under viewers/, and the text of the README and other Markdown files)
+
+Copyright (c) 2026 Adidev Jhunjhunwala, Jiong Lin, Judah Goldfeder and Hod Lipson
+
+are licensed under the Creative Commons Attribution 4.0 International Licence
+(CC BY 4.0). You may share and adapt them for any purpose provided that you
+give appropriate credit (cite the paper; see CITATION.cff), link to the
+licence, and say whether changes were made.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+Code (the package lihd/, scripts/, analysis/, validation/, tests/ and the
+viewers' JavaScript) is under the MIT licence: see LICENSE.
+
+Third-party material keeps its own licence:
+- analysis/common/fonts/ (Latin Modern fonts): GUST Font License; see
+  analysis/common/fonts/LICENCE-latin-modern.txt
+- viewers/ bundles three.js (MIT); see viewers/THIRD_PARTY_LICENCES.md

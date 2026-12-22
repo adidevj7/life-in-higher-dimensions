@@ -1,0 +1,19 @@
+{
+ "campaign": "rolling_penalised",
+ "dim": 2,
+ "seed": 7,
+ "n_frames_recorded": 253,
+ "frame_interval_s": 0.03958333333333333,
+ "record_every": 57,
+ "recorded_fitness": 81.11200140673958,
+ "replay_distance": 81.3814468383789,
+ "source_sha256": "a6a2a154226659f9c39793c1d75776fda4371984bfc9db9c3ed35f15dc821348",
+ "steady_travel": [
+  61.17113768005372,
+  -0.2997936778664587
+ ],
+ "mirrored_x": false,
+ "frames": {
+  "gallery": 115
+ }
+}

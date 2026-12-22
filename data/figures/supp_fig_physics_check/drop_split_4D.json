@@ -1,0 +1,15 @@
+{
+ "dimension": 4,
+ "total_mass_kg": 81.9028544202447,
+ "dt_s": 0.0006944444444444445,
+ "drag": 1.0,
+ "kinetic_split": {
+  "KE_def_min": 0.0,
+  "KE_def_min_rel_KEmax": 0.0,
+  "n_airborne_steps": 978,
+  "first_contact_t": 0.4881944444444445,
+  "internal_force_sum_max_over_Mg": 3.085911668697043e-07,
+  "internal_force_sum_max_over_abs": 1.7805257050842588e-07
+ },
+ "flick": null
+}

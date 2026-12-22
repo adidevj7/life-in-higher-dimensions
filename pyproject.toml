@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lihd"
+version = "1.0"
+description = "Life in Higher Dimensions: a differentiable soft-body simulator in which the number of spatial dimensions is a parameter, and the code that evolves and trains organisms in it"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Adidev Jhunjhunwala" },
+  { name = "Jiong Lin" },
+  { name = "Judah Goldfeder" },
+  { name = "Hod Lipson" },
+]
+dependencies = [
+  "numpy==2.3.3",
+  "taichi==1.7.4",
+  "torch==2.8.0",
+  "scipy==1.18.0",
+]
+
+[project.optional-dependencies]
+analysis = ["matplotlib==3.10.9", "pillow==12.2.0", "pandas==3.0.3", "statsmodels==0.14.6"]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["lihd*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["slow: takes more than about a minute on four CPU threads"]
+addopts = "-m 'not slow'"

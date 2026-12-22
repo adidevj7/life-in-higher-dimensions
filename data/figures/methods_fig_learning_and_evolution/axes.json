@@ -1,0 +1,59 @@
+{
+ "about": "Plot boxes (page points, lower left origin) and data limits of the three graphs B, E and F, to read the drawn marks back in data units.",
+ "axes": {
+  "B": {
+   "box_pt": [
+    341.5748031496063,
+    474.5196850393701,
+    170.07874015748027,
+    89.57480314960627
+   ],
+   "xlim": [
+    0.0,
+    412.0
+   ],
+   "ylim": [
+    -1.0,
+    60.0
+   ],
+   "xlabel": "learning iteration",
+   "ylabel": "distance in 10 s (m)"
+  },
+  "E": {
+   "box_pt": [
+    39.68503937007874,
+    25.51181102362205,
+    185.6692913385827,
+    237.82677165354335
+   ],
+   "xlim": [
+    0.0,
+    79.214409
+   ],
+   "ylim": [
+    -2.517790036438289,
+    0.11989476363991854
+   ],
+   "xlabel": "distance in 10 s (m)",
+   "ylabel": "youth, 1 / (1 + age)"
+  },
+  "F": {
+   "box_pt": [
+    272.1259842519685,
+    25.51181102362205,
+    239.52755905511813,
+    201.7447744507755
+   ],
+   "xlim": [
+    -0.6,
+    30.6
+   ],
+   "ylim": [
+    0.0,
+    88.0
+   ],
+   "xlabel": "generation",
+   "ylabel": "distance in 10 s (m)"
+  }
+ }
+}

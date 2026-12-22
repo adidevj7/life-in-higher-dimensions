@@ -1,0 +1,82 @@
+{
+ "campaign": "main",
+ "dimension": 3,
+ "seed": 7,
+ "replay_set": "A",
+ "frames": 1801,
+ "frame_dt_s": 0.005555555555555556,
+ "nodes": 131,
+ "replay_distance_m": 76.68276977539062,
+ "stored_fitness_m": 77.01149305701256,
+ "travel_gravity_plane": "02",
+ "rigid_rotation": {
+  "turns": {
+   "01": -0.04840014933173426,
+   "02": 0.007142472108003643,
+   "12": 0.06729342387882786
+  },
+  "winding_turns": {
+   "01": -0.09209842383075427,
+   "02": 0.07107977545625598,
+   "12": -0.1382054378654888
+  },
+  "fit_residual_mean": 0.2587675011879696,
+  "fit_residual_p95": 0.33681326278821727,
+  "net_principal_turns": 0.08319852318691352,
+  "net_second_turns": 0.0,
+  "principal_plane_vs_travel_gravity_deg": [
+   8.537736462515939e-07,
+   85.07517875161216
+  ],
+  "wheel": {
+   "distance": 76.68276977539062,
+   "com_distance": 76.68277490201147,
+   "turns_travel_gravity": 0.007142472108003643,
+   "com_height_mean": 0.9451673723103878,
+   "share_com_height": -0.0005531454589821547,
+   "share_enclosing_radius": -0.001189995377000481
+  }
+ },
+ "winding_every_step": {
+  "01": -0.0935512142731071,
+  "02": 0.07043173084673597,
+  "12": -0.14122636804742073
+ },
+ "contact_split": {
+  "distance": 76.68277047032294,
+  "split_of_distance": {
+   "distance": 76.68277047032294,
+   "flight_frac_time": 0.5208217656857301,
+   "flight_distance": 42.56180078024016,
+   "slip": 3.021522420565041,
+   "deformation": 29.583327775893547,
+   "roll_by_plane": {
+    "01": 0.07688735940080156,
+    "02": 1.4625114696948418
+   },
+   "roll_total": 1.5393988290956433,
+   "check_sum_minus_com": 0.0
+  },
+  "split_share": {
+   "roll": 0.02007489843747113,
+   "deformation": 0.3857884580127764,
+   "slip": 0.039402885446534607,
+   "flight": 0.5550373378425606
+  },
+  "net_turns_velocity_fit": {
+   "01": 0.03411651238761721,
+   "02": 0.24497821061781036,
+   "12": -0.06904969723824216
+  },
+  "stance_slip_speed_mean": 0.6348243845571288,
+  "stance_slip_over_com_speed": 0.07877262281787012,
+  "stick_frac_loaded_node_frames": 0.5862178469355351,
+  "mean_load_over_weight": 0.9532826925437068
+ },
+ "circulation": {
+  "share_mass_gt1_turn": 0.06042496798999671,
+  "share_mass_gt3_turns": 0.055776893476617365,
+  "mean_turns_forward_sense": -0.0648382393874672,
+  "airborne_frac_after_1s": 0.5515114127082048
+ }
+}

@@ -1,0 +1,12 @@
+# Versions used for the paper's runs and analysis (Python 3.13).
+# The CPU build of PyTorch is enough: it only stores the weights.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.3
+taichi==1.7.4
+torch==2.8.0
+scipy==1.18.0
+matplotlib==3.10.9
+pillow==12.2.0
+pandas==3.0.3
+statsmodels==0.14.6
+pytest>=8

@@ -1,0 +1,24 @@
+{
+  "description": "Main runs, 3D (seeds 7, 42, 123, 2026, 2718). bodies_per_batch and the number of GPUs change the starting weights of new brains; the paper's runs used 24 bodies per batch on 1 GPU in their last segment (per run: 'recorded_runs').",
+  "base": "../shared.json",
+  "settings": {
+    "dim": 3,
+    "spring_scale": 10.0,
+    "mass_scale": 0.37,
+    "rolling_penalty": "off",
+    "seed": 42,
+    "bodies_per_batch": 24,
+    "padding_nodes": 64,
+    "padding_muscles": 1536
+  },
+  "placement": {
+    "gpus": 1
+  },
+  "recorded_runs": {
+    "seed 7": "24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU (by resumed segment)",
+    "seed 42": "48 bodies per batch on 1 GPU",
+    "seed 123": "24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU (by resumed segment)",
+    "seed 2026": "24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU (by resumed segment)",
+    "seed 2718": "24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU; 24 bodies per batch on 1 GPU (by resumed segment)"
+  }
+}

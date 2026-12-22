@@ -1,0 +1,42 @@
+# Install on Python 3.13, compile and lint, run the fast tests and the quick start.
+# The large files (Git LFS) are not downloaded: nothing here needs them.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GIT_LFS_SKIP_SMUDGE: "1"
+      CUDA_VISIBLE_DEVICES: ""
+      OMP_NUM_THREADS: "2"
+      PYTHONDONTWRITEBYTECODE: "1"
+      TI_SKIP_VERSION_CHECK: "ON"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+      - name: Compile every module
+        run: python -m compileall -q lihd scripts analysis validation viewers tests
+      - name: Lint (unused imports and names)
+        run: python -m pyflakes lihd scripts analysis validation viewers tests
+      - name: Configs against the paper's settings tables
+        run: python scripts/check_configs_against_paper.py
+      - name: Fast tests
+        run: pytest -q
+      - name: Quick start
+        run: python scripts/quickstart.py --threads 2

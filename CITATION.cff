@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Life in Higher Dimensions: code and data"
+type: software
+version: "1.0"
+authors:
+  - family-names: Jhunjhunwala
+    given-names: Adidev
+  - family-names: Lin
+    given-names: Jiong
+  - family-names: Goldfeder
+    given-names: Judah
+  - family-names: Lipson
+    given-names: Hod
+repository-code: "https://github.com/adidevj7/life-in-higher-dimensions"
+url: "https://ajhun.com/life-in-higher-dims"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Life in Higher Dimensions"
+  authors:
+    - family-names: Jhunjhunwala
+      given-names: Adidev
+    - family-names: Lin
+      given-names: Jiong
+    - family-names: Goldfeder
+      given-names: Judah
+    - family-names: Lipson
+      given-names: Hod
+  year: 2026
+  url: "https://arxiv.org/abs/2612.29177"
+  notes: "arXiv preprint arXiv:2612.29177"

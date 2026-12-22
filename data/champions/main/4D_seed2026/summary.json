@@ -1,0 +1,50 @@
+{
+ "campaign": "main",
+ "dimension": 4,
+ "seed": 2026,
+ "champion_uid": 1450,
+ "champion_generation_born": 30,
+ "generations_run": 30,
+ "cells": 306,
+ "muscles": 2128,
+ "muscles_source": "rows of W2 in the brain",
+ "fitness": 78.16544336080551,
+ "paper_table": {
+  "dimension": 4,
+  "seed": 2026,
+  "campaign": "main",
+  "cells": 306,
+  "muscles": 2128,
+  "distance_m": 78.2,
+  "speed_m_per_s": 8.65,
+  "length_m": 2.66,
+  "relative_speed_L_per_s": 3.25,
+  "froude_L": 2.87,
+  "turns": 9.81,
+  "cpu_replay_m": 78.2
+ },
+ "brain_location": "large_data",
+ "brain_sha256": "c70d48946a509e418af3aeb6a9f9140a2e121eaaf79d21fcbf720ce254e831ac",
+ "brain_proof": {
+  "run_record_beside_weights_identical_best_fitness": true,
+  "run_record_beside_weights_identical_best_genome": true,
+  "rows_of_W2": 2128,
+  "muscles_in_paper_table": 2128,
+  "rows_match": true,
+  "cpu_replay_check": {
+   "replay_distance": 78.19255828857422,
+   "stored_fitness": 78.16544336080551,
+   "rel_diff": 0.0003468914983766792,
+   "seconds": 135.3
+  },
+  "cpu_replay_paper_analysis": {
+   "replay_distance": 78.23,
+   "stored_fitness": 78.17,
+   "rel_diff": 0.0007675578866573145,
+   "seconds": 122
+  },
+  "tolerance": 0.02,
+  "accepted": true
+ },
+ "brain_provenance": "snapshot of the champion's weights taken from a later copy of the run; proved to be the champion's brain (see brain_proof)"
+}

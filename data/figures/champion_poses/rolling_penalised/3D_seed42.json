@@ -1,0 +1,37 @@
+{
+ "campaign": "rolling_penalised",
+ "dim": 3,
+ "seed": 42,
+ "n_frames_recorded": 253,
+ "frame_interval_s": 0.03958333333333333,
+ "record_every": 57,
+ "recorded_fitness": 77.88188091602996,
+ "replay_distance": 78.72421264648438,
+ "source_sha256": "2dda2cc6305b74a82e2cd46e9b6bf3bd2bdc83dfb7f3ea4f5ea85ddbe2ce887c",
+ "steady_travel": [
+  59.03840844971792,
+  -1.1452990834202081,
+  -0.36746684829475795
+ ],
+ "pooled_covariance_heading": [
+  [
+   0.9734952724939022,
+   -0.19730953557178188,
+   0.18483214515039378
+  ],
+  [
+   -0.19730953557178188,
+   0.3778136036998126,
+   -0.00857786914995678
+  ],
+  [
+   0.18483214515039378,
+   -0.00857786914995678,
+   0.20967497706528096
+  ]
+ ],
+ "colour_range": {},
+ "frames": {
+  "gallery": 111
+ }
+}

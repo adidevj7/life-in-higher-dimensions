@@ -1,0 +1,60 @@
+campaign,run,segment,gpu,n_gpu,bodies_per_batch,first_generation,last_generation,wall_hours,gpu_hours,gpu_share
+main,2D_seed42,1,RTX 2080 Ti,1,48,0,30,35.067,35.067,1.0
+main,2D_seed7,1,RTX 2080 Ti,1,48,0,30,37.885,37.885,1.0
+main,2D_seed123,1,RTX 2080 Ti,1,48,0,21,29.903,29.903,1.0
+main,2D_seed123,2,RTX 2080 Ti,1,48,22,22,1.849,1.849,1.0
+main,2D_seed123,3,RTX 2080 Ti,1,48,23,30,10.005,10.005,1.0
+main,2D_seed2026,1,RTX 2080 Ti,1,48,0,30,34.14,34.14,1.0
+main,2D_seed2718,1,RTX 2080 Ti,1,48,0,30,35.396,35.396,1.0
+main,3D_seed42,1,RTX PRO 6000 Blackwell,1,48,0,30,44.994,44.994,1.0
+main,3D_seed7,1,RTX 2080 Ti,1,24,0,22,70.627,70.627,1.0
+main,3D_seed7,2,RTX 2080 Ti,1,24,23,24,6.656,6.656,1.0
+main,3D_seed7,3,RTX 2080 Ti,1,24,25,25,4.821,4.821,1.0
+main,3D_seed7,4,RTX 2080 Ti,1,24,26,30,14.993,14.993,1.0
+main,3D_seed123,1,RTX 2080 Ti,1,24,0,28,78.387,78.387,1.0
+main,3D_seed123,2,RTX 2080 Ti,1,24,29,30,5.8,5.8,1.0
+main,3D_seed2026,1,RTX 2080 Ti,1,24,0,23,70.666,70.666,1.0
+main,3D_seed2026,2,RTX 2080 Ti,1,24,24,24,4.523,4.523,1.0
+main,3D_seed2026,3,RTX 2080 Ti,1,24,25,30,19.196,19.196,1.0
+main,3D_seed2718,1,RTX 2080 Ti,1,24,0,22,70.652,70.652,1.0
+main,3D_seed2718,2,RTX 2080 Ti,1,24,23,23,3.667,3.667,1.0
+main,3D_seed2718,3,RTX 2080 Ti,1,24,24,30,19.016,19.016,1.0
+main,4D_seed42,1,H100,2,24,0,3,39.363,78.726,1.0
+main,4D_seed42,2,RTX 2080 Ti,4,12,4,30,93.949,375.794,1.0
+main,4D_seed7,1,RTX PRO 6000 Blackwell,1,48,0,30,130.722,130.722,1.0
+main,4D_seed123,1,RTX PRO 6000 Blackwell,1,48,0,30,117.936,117.936,1.0
+main,4D_seed2026,1,RTX PRO 6000 Blackwell,1,48,0,30,136.447,136.447,1.0
+main,4D_seed2718,1,RTX PRO 6000 Blackwell,1,48,0,30,129.533,129.533,1.0
+main,5D_seed42,1,H200,2,24,0,20,168.006,336.012,1.0
+main,5D_seed42,2,H200,2,24,21,30,80.435,160.871,1.0
+main,5D_seed7,1,H200,2,24,0,25,168.007,336.014,1.0
+main,5D_seed7,2,H200,2,24,26,30,33.041,66.082,1.0
+main,5D_seed123,1,H200,2,24,0,25,168.007,336.014,1.0
+main,5D_seed123,2,H200,2,24,26,30,30.771,61.542,1.0
+main,5D_seed2026,1,H200,2,24,0,25,168.004,336.008,1.0
+main,5D_seed2026,2,H200,2,24,26,30,30.886,61.772,1.0
+main,5D_seed2718,1,H200,2,24,0,18,168.0,335.999,1.0
+main,5D_seed2718,2,H200,2,24,19,30,119.189,238.379,1.0
+rolling_penalised,2D_seed42,1,RTX 2080 Ti,2,24,0,6,29.45,19.633,0.3333333333333333
+rolling_penalised,2D_seed42,2,RTX 4090,1,48,,,1.897,1.897,1.0
+rolling_penalised,2D_seed42,3,RTX 2080 Ti,2,24,7,30,43.884,42.404,time-sliced
+rolling_penalised,2D_seed7,1,RTX 2080 Ti,2,24,0,9,29.45,19.633,0.3333333333333333
+rolling_penalised,2D_seed7,2,RTX 4090,1,48,,,1.981,1.981,1.0
+rolling_penalised,2D_seed7,3,RTX 2080 Ti,2,24,10,11,9.951,6.634,time-sliced
+rolling_penalised,2D_seed7,4,RTX 2080 Ti,1,48,12,30,24.904,24.904,1.0
+rolling_penalised,2D_seed123,1,RTX 2080 Ti,2,24,0,9,29.45,19.633,0.3333333333333333
+rolling_penalised,2D_seed123,2,RTX 4090,1,48,,,1.913,1.913,1.0
+rolling_penalised,2D_seed123,3,RTX 2080 Ti,2,24,10,30,42.047,38.73,time-sliced
+rolling_penalised,3D_seed42,1,H100,1,48,0,30,51.394,51.394,1.0
+rolling_penalised,3D_seed7,1,H100,1,48,0,30,52.978,52.978,1.0
+rolling_penalised,3D_seed123,1,H100,1,48,0,30,54.946,54.946,1.0
+rolling_penalised,4D_seed42,1,H100,1,48,0,30,136.565,136.565,1.0
+rolling_penalised,4D_seed7,1,H100,1,48,0,30,145.467,145.467,1.0
+rolling_penalised,4D_seed123,1,H100,1,48,0,30,148.231,148.231,1.0
+rolling_penalised,5D_seed42,1,H100,2,24,0,5,42.659,85.318,1.0
+rolling_penalised,5D_seed42,2,H200,2,24,6,27,168.0,336.0,1.0
+rolling_penalised,5D_seed42,3,H200,2,24,28,30,26.139,52.278,1.0
+rolling_penalised,5D_seed7,1,H200,2,24,0,23,168.0,336.0,1.0
+rolling_penalised,5D_seed7,2,H200,2,24,24,30,47.689,95.378,1.0
+rolling_penalised,5D_seed123,1,H100,2,24,0,22,168.008,336.016,1.0
+rolling_penalised,5D_seed123,2,H200,2,24,23,30,45.433,90.866,1.0

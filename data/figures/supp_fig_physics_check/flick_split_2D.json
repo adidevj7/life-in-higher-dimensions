@@ -1,0 +1,23 @@
+{
+ "dimension": 2,
+ "total_mass_kg": 9.212403863668442,
+ "dt_s": 0.0006944444444444445,
+ "drag": 1.0,
+ "kinetic_split": {
+  "KE_def_min": 5.684341886080802e-14,
+  "KE_def_min_rel_KEmax": 2.098746069988627e-15,
+  "n_airborne_steps": 0,
+  "first_contact_t": 0.0,
+  "internal_force_sum_max_over_Mg": 2.080232819173107e-07,
+  "internal_force_sum_max_over_abs": 6.44124098759603e-08
+ },
+ "flick": {
+  "H_flick_m": 0.3,
+  "omega_rad_s": 2.5259074247543936,
+  "I_xu": 8.490151420589559,
+  "KE_flick": 27.084467359185226,
+  "Mg_Hflick": 27.084467359185222,
+  "half_width_x": 1.440000057220459,
+  "height": 2.4941532015800476
+ }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life in Higher Dimensions</title>
+<meta name="description" content="Soft-bodied organisms evolved in two to five spatial dimensions.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="lihd/assets/css/lihd.css">
+</head>
+<body>
+<div class="lihd-page">
+  <header class="lihd-head">
+    <h1 class="lihd-title"><a id="lihd-title" href="#home" title="All views">Life in Higher Dimensions</a></h1>
+    <nav class="lihd-links" aria-label="Paper links">
+      <a id="lihd-link-arxiv" href="https://arxiv.org/abs/2612.29177">arXiv <span aria-hidden="true">&#8599;</span></a>
+      <a id="lihd-link-video" href="#">Video <span aria-hidden="true">&#8599;</span></a>
+    </nav>
+  </header>
+
+  <div class="lihd-tabbar" role="tablist" aria-label="Bodies and sections" id="lihd-tabs">
+    <div class="lihd-tabs-main" id="lihd-tabs-main" role="none"></div>
+    <div class="lihd-tabs-side" id="lihd-tabs-side" role="none"></div>
+  </div>
+
+  <main>
+    <section class="lihd-panel lihd-home" id="lihd-panel-home" aria-label="All views" hidden></section>
+    <section class="lihd-panel" id="lihd-panel-creature" role="tabpanel" hidden>
+      <div class="lihd-stageblock" id="lihd-stageblock">
+        <div class="lihd-stage" id="lihd-stage">
+          <div class="lihd-status" id="lihd-status" aria-live="polite"></div>
+        </div>
+        <div class="lihd-smalls" id="lihd-smalls"></div>
+      </div>
+      <div class="lihd-under">
+        <button type="button" class="lihd-playbtn" id="lihd-playbtn" aria-pressed="false">Pause</button>
+        <p class="lihd-caption" id="lihd-caption"></p>
+        <div class="lihd-switches" id="lihd-switches"></div>
+      </div>
+    </section>
+    <section class="lihd-panel" id="lihd-panel-method" role="tabpanel" hidden>
+      <p class="lihd-quiet" id="lihd-method-status">Loading</p>
+    </section>
+    <section class="lihd-panel" id="lihd-panel-explore" role="tabpanel" hidden>
+      <div id="lihd-explore"></div>
+      <p class="lihd-quiet" id="lihd-explore-status" hidden>In preparation</p>
+    </section>
+  </main>
+</div>
+<script src="lihd/site.config.js"></script>
+<script src="lihd/assets/js/lihd-viewer.js"></script>
+<script src="lihd/assets/js/lihd-shell.js"></script>
+</body>
+</html>

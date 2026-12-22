@@ -1,0 +1,19 @@
+{
+ "campaign": "main",
+ "dim": 2,
+ "seed": 123,
+ "n_frames_recorded": 253,
+ "frame_interval_s": 0.03958333333333333,
+ "record_every": 57,
+ "recorded_fitness": 78.3733696937561,
+ "replay_distance": 78.26726531982422,
+ "source_sha256": "65ea72144d0090e0885e0e9294ec7ad8823218fe0689ec6ea515f0387543dd18",
+ "steady_travel": [
+  58.97408436934153,
+  0.3233317760440211
+ ],
+ "mirrored_x": false,
+ "frames": {
+  "gallery": 141
+ }
+}

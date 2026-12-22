@@ -1,0 +1,22 @@
+{
+  "description": "Rolling-penalised runs, 5D (seeds 7, 42, 123). bodies_per_batch and the number of GPUs change the starting weights of new brains; the paper's runs used 24 bodies per batch on 2 GPUs in their last segment (per run: 'recorded_runs').",
+  "base": "../shared.json",
+  "settings": {
+    "dim": 5,
+    "spring_scale": 2.5,
+    "mass_scale": 4.5,
+    "rolling_penalty": "subtract",
+    "seed": 42,
+    "bodies_per_batch": 24,
+    "padding_nodes": 64,
+    "padding_muscles": 1536
+  },
+  "placement": {
+    "gpus": 2
+  },
+  "recorded_runs": {
+    "seed 7": "24 bodies per batch on 2 GPUs; 24 bodies per batch on 2 GPUs (by resumed segment)",
+    "seed 42": "24 bodies per batch on 2 GPUs; 24 bodies per batch on 2 GPUs; 24 bodies per batch on 2 GPUs (by resumed segment)",
+    "seed 123": "24 bodies per batch on 2 GPUs; 24 bodies per batch on 2 GPUs (by resumed segment)"
+  }
+}

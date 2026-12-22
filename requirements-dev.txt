@@ -1,0 +1,2 @@
+# Tools for development and the continuous integration (not needed to use the code).
+pyflakes==4.1.0

@@ -1,0 +1,44 @@
+{
+ "dimension": 4,
+ "finite": true,
+ "body": {
+  "cells": 148,
+  "nodes": 282,
+  "total_mass_kg": 33.98523361142725
+ },
+ "settings": {
+  "mu": 1200.0,
+  "lambda": 4800.0,
+  "spring_scale": 5.0,
+  "mass_scale": 1.0,
+  "mass_floor": 0.08,
+  "damping_cap": 1.5,
+  "substeps": 12,
+  "dt_s": 0.0006944444444444445,
+  "friction": 1.5,
+  "ground_k": 24000.0,
+  "ground_c": 240.0,
+  "drag": 1.0,
+  "self_contact": true,
+  "contact_radius_m": 0.12,
+  "kappa": 400.0
+ },
+ "energy_total": {
+  "max_step_increase": -3.719086717524078e-05,
+  "n_increasing_steps": 0,
+  "float32_scale": 6.880783585111751e-05
+ },
+ "settle": {
+  "vol_ratio_min": 0.9621423141221896,
+  "vol_ratio_final": 0.9941898673628738,
+  "max_inverted_simplices": 0
+ },
+ "budget": {
+  "n_capped_steps": 0,
+  "injected_in_capped_steps_over_Mgh": 0.0,
+  "residual_other_steps_over_Mgh": -0.004502271147354662
+ },
+ "force_check_max_rel_err": 1.1551093108736882e-05,
+ "gradient_check_rel_err": 1.0373365860587382e-08,
+ "flick": null
+}

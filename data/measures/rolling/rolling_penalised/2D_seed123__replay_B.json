@@ -1,0 +1,67 @@
+{
+ "campaign": "rolling_penalised",
+ "dimension": 2,
+ "seed": 123,
+ "replay_set": "B",
+ "frames": 1801,
+ "frame_dt_s": 0.005555555555555556,
+ "nodes": 111,
+ "replay_distance_m": 87.0703125,
+ "stored_fitness_m": 86.70856938892365,
+ "travel_gravity_plane": "01",
+ "rigid_rotation": {
+  "turns": {
+   "01": -0.03889034374995333
+  },
+  "winding_turns": {
+   "01": -0.01731898870457822
+  },
+  "fit_residual_mean": 0.20443678241694424,
+  "fit_residual_p95": 0.4364468640319589,
+  "wheel": {
+   "distance": 87.0703125,
+   "com_distance": 87.07030542857508,
+   "turns_travel_gravity": -0.03889034374995333,
+   "com_height_mean": 1.7960699964918243,
+   "share_com_height": 0.005040513764747458,
+   "share_enclosing_radius": 0.01319263425588937
+  }
+ },
+ "winding_every_step": {
+  "01": -0.01759256713125402
+ },
+ "contact_split": {
+  "distance": 87.07032451815202,
+  "split_of_distance": {
+   "distance": 87.07032451815202,
+   "flight_frac_time": 0.5558023320377568,
+   "flight_distance": 52.70453586517685,
+   "slip": -1.0438084749199275,
+   "deformation": 35.773699412717576,
+   "roll_by_plane": {
+    "01": -0.3388503567307869
+   },
+   "roll_total": -0.3388503567307869,
+   "check_sum_minus_com": 0.0
+  },
+  "split_share": {
+   "roll": -0.0038916859286558065,
+   "deformation": 0.4108598378458971,
+   "slip": -0.011988108241198975,
+   "flight": 0.6053099739416873
+  },
+  "net_turns_velocity_fit": {
+   "01": -0.05242743880299584
+  },
+  "stance_slip_speed_mean": 0.5479086719396974,
+  "stance_slip_over_com_speed": 0.05880010560949531,
+  "stick_frac_loaded_node_frames": 0.6114551083591331,
+  "mean_load_over_weight": 0.951021214045769
+ },
+ "circulation": {
+  "share_mass_gt1_turn": 0.0,
+  "share_mass_gt3_turns": 0.0,
+  "mean_turns_forward_sense": -0.019689059955813888,
+  "airborne_frac_after_1s": 0.5891425046267736
+ }
+}

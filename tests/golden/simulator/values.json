@@ -1,0 +1,43 @@
+{
+ "codegen_sha256": {
+  "2": {
+   "fem": "78d4b9173f737e2418ef39f9585a49350a9b1623ac46e1ff73fcd30c854014d7",
+   "spring_integrate": "f45041d25e81b9dade4ad6600d604c72d385c9c56c7a2cf7a11ad0c0bed4f21a"
+  },
+  "3": {
+   "fem": "c0a0d3bfa9d8453581d9bc87da00a0dcbcf6da5c6ef420d5c31b58391ac2b432",
+   "spring_integrate": "49998347be999a0b09b99510f81ceaee8d278bd685babc430ce61d5457376576"
+  },
+  "4": {
+   "fem": "b54c31d7cdd61aae1f12207f875d3c1d0a71b24afc54c91ff2c0a80b8a0c04e3",
+   "spring_integrate": "acd5e5840df131955483c2322669c34916abc263895c79cd92ec6b306b594e2a"
+  },
+  "5": {
+   "fem": "081279c6c06776b511fcb3ab16d0e018e93dad433f31c1d2222f0fcbb048776f",
+   "spring_integrate": "6a63b7bc3c4497d84ad689a3aaf2243d72668128e62aa55db2745c3bb2f02aef"
+  },
+  "6": {
+   "fem": "6b1528bbe97fb7b5492370c1a7fdd77bd23cf122b63561035f8c5167e6999cee",
+   "spring_integrate": "ab5fafc1e6a5f7b48b03b4e0eee0d2e30dcdff1d290e903aa4e71f4acb498a96"
+  }
+ },
+ "replay_2d_1s": {
+  "distance": -0.011542290449142456,
+  "com_end": [
+   0.46845772862434387,
+   0.43084821105003357
+  ]
+ },
+ "fused_2d_1s": {
+  "distance": -0.01154223084449768
+ },
+ "learn_2d_3steps": {
+  "curve": [
+   0.45901,
+   0.46141,
+   0.46453
+  ],
+  "best": 0.46453461050987244,
+  "scoring_fitness": -0.015465378761291504
+ }
+}

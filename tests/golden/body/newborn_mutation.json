@@ -1,0 +1,242 @@
+{
+ "newborn": {
+  "2D_0": {
+   "seed_args": [
+    42,
+    0,
+    0,
+    "newborn"
+   ],
+   "n_cells": 129,
+   "sha256": "cc145336a7910b164393c7dda877686e036bb61d1572f82d5f2737b34a2886ac"
+  },
+  "2D_1": {
+   "seed_args": [
+    42,
+    0,
+    1,
+    "newborn"
+   ],
+   "n_cells": 92,
+   "sha256": "d0d68a971576b0bfc74a0371e2f47552dd08656a26ecce9d42f23679aebb262c"
+  },
+  "2D_2": {
+   "seed_args": [
+    42,
+    0,
+    2,
+    "newborn"
+   ],
+   "n_cells": 91,
+   "sha256": "30f2e69b7a9a66791b4a61cb92e551d93bcdfe563882f2ffa46361f51ff86a3e"
+  },
+  "3D_0": {
+   "seed_args": [
+    42,
+    0,
+    0,
+    "newborn"
+   ],
+   "n_cells": 126,
+   "sha256": "4f1344cab047be2e73d472f7f65995a6e8d28c2d9b096cbdfea2178db178031a"
+  },
+  "3D_1": {
+   "seed_args": [
+    42,
+    0,
+    1,
+    "newborn"
+   ],
+   "n_cells": 92,
+   "sha256": "c00fc8aedff77573711e6be7bf8dea501e4d6a0101f074d6600ec266238449f3"
+  },
+  "3D_2": {
+   "seed_args": [
+    42,
+    0,
+    2,
+    "newborn"
+   ],
+   "n_cells": 90,
+   "sha256": "bdf1edd2a83d92487d932a17f9065a318b4d3b28ed9ec89e3994b19a53f4df2b"
+  },
+  "4D_0": {
+   "seed_args": [
+    42,
+    0,
+    0,
+    "newborn"
+   ],
+   "n_cells": 123,
+   "sha256": "667906de2903c3e38dbf4cd1659447b19e5192105845fdc1c35dfd4ecca6ab2b"
+  },
+  "4D_1": {
+   "seed_args": [
+    42,
+    0,
+    1,
+    "newborn"
+   ],
+   "n_cells": 91,
+   "sha256": "10d36c0a852d82200fe15b46b2e4aa4c2e274eb7ce38f9b5a08327d2316cbfc9"
+  },
+  "4D_2": {
+   "seed_args": [
+    42,
+    0,
+    2,
+    "newborn"
+   ],
+   "n_cells": 90,
+   "sha256": "7a7df99147f2c628126499218ebf35a2c958b4345c53e07e67d5bb65bfb4e8df"
+  }
+ },
+ "mutation_chain": {
+  "2D": [
+   {
+    "op": "remodel",
+    "n_cells": 136,
+    "sha256": "cab3ba4f6b0d3accfa388185423d12c29578e2e378f6b8dcc9d94dfc64f9348d"
+   },
+   {
+    "op": "limb",
+    "n_cells": 151,
+    "sha256": "9154706ab3a022eb972af4ed9145fd860f87976942bb471ac652401085b61ff4"
+   },
+   {
+    "op": "add",
+    "n_cells": 160,
+    "sha256": "3d99407b53ace1d84f924ce50599757e0c303ffffa44b067931506a6e03fa4d0"
+   },
+   {
+    "op": "limb",
+    "n_cells": 178,
+    "sha256": "28597042fd90f0a333b9c6506ec0b8232d3695fb5a3a306b62dc006c86324b22"
+   },
+   {
+    "op": "remove",
+    "n_cells": 164,
+    "sha256": "c6995c9ddcab9c0f05245c9a8ad0aed37cc6585c404a7e8de9c05a049c32d6d5"
+   },
+   {
+    "op": "amputate",
+    "n_cells": 148,
+    "sha256": "1e9a5abf1826050099937c8c1a643afc0df8e1cf1d06de80c52eb5a580a7c6a5"
+   },
+   {
+    "op": "amputate",
+    "n_cells": 133,
+    "sha256": "a2b9bba45aeeeccc77e91011bbbf1c3bd9ec5a8abdeaa4558c1e074aad82ffad"
+   },
+   {
+    "op": "limb",
+    "n_cells": 149,
+    "sha256": "a770534ac681d66fdb00d6020d41684726f28b2f00fdd909cf4734242188db22"
+   },
+   {
+    "op": "graft_prune",
+    "n_cells": 151,
+    "sha256": "6eb26cff6199b25faa91ab7a77343a48ee957302ca74319fa4c231fc941df27d"
+   },
+   {
+    "op": "graft_prune",
+    "n_cells": 156,
+    "sha256": "6a1a23aa5b4d99be50557791b4d509462756790ed3fb43ac73fe13d99349d309"
+   },
+   {
+    "op": "remodel",
+    "n_cells": 154,
+    "sha256": "e6d8e4701f547edc1743cb93089bb6ab86c9871b52dd5ad5071c9ccb1383508f"
+   },
+   {
+    "op": "limb",
+    "n_cells": 170,
+    "sha256": "88c6247b3ef91773b4a8eaf789f6ac476dc48a703ca95fa4ea96fbe909cc2257"
+   }
+  ],
+  "3D": [
+   {
+    "op": "remodel",
+    "n_cells": 138,
+    "sha256": "4ec5d75049278561a262c86ac0059c5fccfb8588c484bf97741f745d6e2f244f"
+   },
+   {
+    "op": "limb",
+    "n_cells": 156,
+    "sha256": "ecc03eb587c0c0b3dd7c9093005c662dfea424c8e2e398781cfdb1262f5518ef"
+   },
+   {
+    "op": "add",
+    "n_cells": 165,
+    "sha256": "dfaf24fbc7e9da08e069e4516f8e36952524ebb409b95e3135a885b678ef6808"
+   },
+   {
+    "op": "limb",
+    "n_cells": 187,
+    "sha256": "48235775a827b291d607e1963d0627499a03c123c83bbad60b72f0c679fd3506"
+   },
+   {
+    "op": "remove",
+    "n_cells": 183,
+    "sha256": "e50454f4a53d4aaea6df4b1358c53996b172c8cadfc746052d2b763761d1f276"
+   },
+   {
+    "op": "amputate",
+    "n_cells": 171,
+    "sha256": "f5b4083d6d0f0291f46a75155913447277bfbc8ebcbbdc9b016c859d86807ed3"
+   },
+   {
+    "op": "amputate",
+    "n_cells": 157,
+    "sha256": "c42a9f70b61ea30835b7228d2df4c94615ffbf8ee99806275bbdb643815360ea"
+   },
+   {
+    "op": "limb",
+    "n_cells": 177,
+    "sha256": "96e4ebf438c4ba0a853f55fb8ee520abfc95b0c5d0cb82d2893c910f428dfa55"
+   }
+  ],
+  "4D": [
+   {
+    "op": "remodel",
+    "n_cells": 143,
+    "sha256": "bc7cbc96356b7db76f628b8646ac487257c72edc0c161ec4dc4bae8afff5b384"
+   },
+   {
+    "op": "limb",
+    "n_cells": 165,
+    "sha256": "9989bda220c05a5e2f9fbedf7c4473fc0967edcf0fa8282ada0d78ac0e1bfec5"
+   },
+   {
+    "op": "add",
+    "n_cells": 181,
+    "sha256": "ab86926f472f4e2f09a15f3e0b7f179919eae11a6a05e8c930b05fd9064bac74"
+   },
+   {
+    "op": "limb",
+    "n_cells": 210,
+    "sha256": "57dcf30a810ff86d9c9fa7b2f6935c947147231d86144cad0eb4adab6868a2f7"
+   }
+  ]
+ },
+ "newborn_mesh": {
+  "2D_0": {
+   "nodes": 91,
+   "muscles": 219,
+   "elements": 129,
+   "sha256": "22710633aecf7791905a0763f1d4cb97b1668f18e54a1cad6041c0fbfe4e90d3"
+  },
+  "3D_0": {
+   "nodes": 131,
+   "muscles": 478,
+   "elements": 258,
+   "sha256": "d0d5cdfe8cd7160b98f598c44dc190459bdf0ef94f24568816745946c1fbcad9"
+  },
+  "4D_0": {
+   "nodes": 220,
+   "muscles": 1101,
+   "elements": 793,
+   "sha256": "ee180a43421808d2e9cc5531ad0945b1ac48e5b2307c60c2a8aa2d4e2b8990ef"
+  }
+ }
+}
